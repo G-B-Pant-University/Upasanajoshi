@@ -1,0 +1,25 @@
+
+.env
+# Java compiled files
+*.class
+out/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Windows/macOS files
+Thumbs.db
+.DS_Store
+
+# Environment variables and secrets
+.env
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Local database backups
+*.sql.zip
